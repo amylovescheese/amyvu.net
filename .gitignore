@@ -1,0 +1,10 @@
+# Source PDF exceeds GitHub's 100 MB file limit; extracted web assets live in assets/
+PDF/
+*.pdf
+
+# OS / Editor / Python
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/

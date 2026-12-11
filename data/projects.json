@@ -1,0 +1,278 @@
+{
+  "site": {
+    "owner": "Amy Vu",
+    "title": "Amy Vu — Architecture Portfolio",
+    "eyebrow": "Selected Works",
+    "heading": "Amy Vu",
+    "greeting": "Welcome. Choose a project below to explore architectural drawings, physical models, and spatial studies.",
+    "domain": "amyvu.net"
+  },
+  "projects": [
+    {
+      "number": "01",
+      "slug": "shedscape",
+      "title": "Shedscape",
+      "type": "Public Library",
+      "location": "Enterprize Park, Melbourne",
+      "year": "2026",
+      "subject": "Studio Delta",
+      "focus": "Soft Boundaries",
+      "software": ["Rhino", "Twinmotion", "Affinity"],
+      "hero": {
+        "src": "assets/projects/shedscape/hero.jpg",
+        "alt": "Shedscape public library exterior view along the Yarra River at Enterprize Park, Melbourne"
+      },
+      "description": [
+        "Once, the library was a place we went to find something. A book, a piece of information, an answer.",
+        "But as knowledge has moved beyond the shelf and into the digital world, the reason to enter a library has begun to change. We come not only to read, but to meet, study, discuss, create and spend time together. This project asks: if information can now be accessed anywhere, what should a library give us that cannot be found on a screen?",
+        "Externally, the building presents itself as a series of distinct modules. Yet what appears divided from the outside becomes connected within.",
+        "There are no solid walls dictating where one activity must end and another must begin. Instead, changes in levels, roof heights, skylights and water create soft boundaries."
+      ],
+      "blocks": [
+        {
+          "type": "figure",
+          "title": "Floor Plan",
+          "subtitle": "1:200 @ A2",
+          "src": "assets/projects/shedscape/plan.jpg",
+          "alt": "Shedscape architectural floor plan with spatial legend and scale bar",
+          "frame": "paper"
+        },
+        {
+          "type": "steps",
+          "title": "Massing Sequence",
+          "cols": 4,
+          "items": [
+            {
+              "label": "01 — Lay the Grid",
+              "src": "assets/projects/shedscape/diagram-1.png",
+              "alt": "Diagram showing structural grid layout"
+            },
+            {
+              "label": "02 — Define the Footprint",
+              "src": "assets/projects/shedscape/diagram-2.png",
+              "alt": "Diagram defining program footprint modules"
+            },
+            {
+              "label": "03 — Raise the Volume",
+              "src": "assets/projects/shedscape/diagram-3.png",
+              "alt": "Diagram raising extruded building volumes"
+            },
+            {
+              "label": "04 — Manipulate the Roof",
+              "src": "assets/projects/shedscape/diagram-4.png",
+              "alt": "Diagram showing pitched shed roofs and skylights"
+            }
+          ]
+        },
+        {
+          "type": "stack",
+          "title": "Sections",
+          "subtitle": "1:100 @ A2",
+          "items": [
+            {
+              "src": "assets/projects/shedscape/section-1.jpg",
+              "alt": "Longitudinal section through stepped social platform, underground auditorium, and sunken seating",
+              "caption": "Longitudinal Section A — Stepped social platform and underground auditorium"
+            },
+            {
+              "src": "assets/projects/shedscape/section-2.jpg",
+              "alt": "Longitudinal section through group study area, mezzanine, and reflecting pool",
+              "caption": "Longitudinal Section B — Group study area, mezzanine, and reflecting pool"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "title": "Physical Model & Spatial Assembly",
+          "cols": 2,
+          "items": [
+            {
+              "src": "assets/projects/shedscape/model-1.jpg",
+              "alt": "Physical architectural model with removable roof plane",
+              "caption": "Removable roof assembly revealing interior spatial continuity"
+            },
+            {
+              "src": "assets/projects/shedscape/model-2.jpg",
+              "alt": "Assembled white architectural model showing clustered shed volumes",
+              "caption": "Assembled massing study"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "title": "Exploded Axonometric",
+          "src": "assets/projects/shedscape/axonometric.png",
+          "alt": "Exploded axonometric drawing showing roof plane, main floor plate, and underground auditorium",
+          "frame": "paper",
+          "maxWidth": "narrow"
+        },
+        {
+          "type": "figure",
+          "title": "Interior Perspectives",
+          "src": "assets/projects/shedscape/interior-1.jpg",
+          "alt": "Interior perspective looking across stepping stones over the reflecting pool under skylight",
+          "caption": "Stepping stones across the interior reflecting pool beneath angled concrete roof planes",
+          "maxWidth": "narrow"
+        },
+        {
+          "type": "grid",
+          "cols": 2,
+          "items": [
+            {
+              "src": "assets/projects/shedscape/interior-2.jpg",
+              "alt": "Mezzanine overlooking main reading tables illuminated by clerestory ribbons of light",
+              "caption": "Between two ribbons of light, the mezzanine overlooks the life below."
+            },
+            {
+              "src": "assets/projects/shedscape/interior-3.jpg",
+              "alt": "Curved stepped terraces descending toward interior courtyard water",
+              "caption": "Curved terraces descend to meet the water, where light and reflection intertwine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "slug": "flinders-street",
+      "title": "Flinders Street Exhibition Space",
+      "type": "Mixed Use",
+      "location": "524 Flinders St, Melbourne",
+      "year": "2026",
+      "subject": "Architectural Technologies 3",
+      "focus": "Documentation, Buildability",
+      "software": ["Revit", "Twinmotion"],
+      "hero": {
+        "src": "assets/projects/flinders-street/hero.jpg",
+        "alt": "Flinders Street Exhibition Space street perspective showing curved perforated white facade"
+      },
+      "description": [
+        "Located at 524 Flinders Street, this mixed-use building brings together exhibition, workplace and social spaces across five levels.",
+        "A welcoming café, semi-outdoor terrace and exhibition space occupy the lower floors, while collaborative workspaces and a rooftop terrace with social lounge sit above.",
+        "The project marked my first experience designing and resolving a building from the ground up in Revit, exploring how architectural, structural and building systems come together.",
+        "Particular attention was given to real-world considerations, buildability, technical detailing, and compliance with the National Construction Code, Australian Standards and Planning Regulations."
+      ],
+      "blocks": [
+        {
+          "type": "grid",
+          "title": "Floor Plans",
+          "subtitle": "1:100",
+          "cols": 2,
+          "frame": "paper",
+          "items": [
+            {
+              "src": "assets/projects/flinders-street/plan-ground.png",
+              "alt": "Ground floor plan at 1:100 showing café, exhibition space, and semi-outdoor terrace",
+              "caption": "Ground Floor Plan — Café, semi-outdoor terrace, and exhibition entry"
+            },
+            {
+              "src": "assets/projects/flinders-street/plan-second.png",
+              "alt": "Second floor plan at 1:100 showing collaborative workspace, meeting room, and staff lounge",
+              "caption": "Second Floor Plan — Collaborative workspace and staff amenities"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "title": "Building & Wall Sections",
+          "cols": 2,
+          "frame": "paper",
+          "items": [
+            {
+              "src": "assets/projects/flinders-street/section-ew.png",
+              "alt": "East-West building section at 1:100 across all five levels and foundation footings",
+              "caption": "East-West Section (1:100)"
+            },
+            {
+              "src": "assets/projects/flinders-street/section-part.png",
+              "alt": "Detailed wall and facade part section at 1:20 with construction callouts",
+              "caption": "Part Section — Facade, slab edge & roof detail (1:20)"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "title": "Axonometric Detail",
+          "subtitle": "1:10",
+          "src": "assets/projects/flinders-street/axonometric-detail.png",
+          "alt": "1:10 axonometric construction detail of curved perforated aluminium screen, balcony screed, and hollowcore slab",
+          "caption": "Click drawing to inspect 1:10 facade, balcony drainage, and structural junction annotations.",
+          "frame": "paper"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "slug": "ex-of-in-house",
+      "title": "Ex of IN House — Parametric Study",
+      "type": "Holiday Accommodation",
+      "location": "60 Round Lake Road, New York",
+      "year": "2026",
+      "subject": "Design Techniques",
+      "focus": "Parametric Design",
+      "software": ["Grasshopper", "Ladybug"],
+      "hero": {
+        "src": "assets/projects/ex-of-in-house/hero.jpg",
+        "alt": "Ex of IN House parametric study exterior render set in forest clearing"
+      },
+      "description": [
+        "Taking Ex of IN House by Steven Holl Architects as a point of departure, this project explores two applications of parametric design: massing exploration and solar optimisation.",
+        "The first uses Grasshopper to rapidly generate geometric variations through adjustable parameters, pushing the original design towards radical geometry and spatial experimentation.",
+        "The second explores variations in the building's second skin, using Ladybug to evaluate solar performance through direct sun-hour analysis across the summer and winter solstices.",
+        "Together, the two explorations reveal parametric design as both a tool for architectural expression and a means of performance-driven decision-making."
+      ],
+      "blocks": [
+        {
+          "type": "figure",
+          "title": "Computational Design Workflow",
+          "src": "assets/projects/ex-of-in-house/workflow.jpg",
+          "alt": "Parametric massing workflow diagram showing variables, constraints, and variations 1 through 3",
+          "frame": "paper"
+        },
+        {
+          "type": "figure",
+          "title": "Parametric Second Skin Variations",
+          "src": "assets/projects/ex-of-in-house/second-skin-variations.jpg",
+          "alt": "Comparison of three parametric louvre second skin variations across isometric and elevation views",
+          "caption": "The second skin design is developed in parallel with solar analysis. In variation 1, Graph Mapper operates as a subdivision method, concentrating louvres toward the south where solar exposure is greatest. This results in the most effective shading performance; however, winter solar access is reduced due to the density of elements. Therefore, variation 2 introduces more dispersed louvres through Double Isotrim, with reduced panel depth and fewer vertical and horizontal divisions to allow greater penetration of low-angle sunlight. Building on this, variation 3 adopts triangular louvres, with a denser distribution above and a more scattered arrangement below, organised through a Dispatch Pattern. After experimenting with the curve attractor, I realised a logic: proximity to the curve reduces rotation, making louvres more perpendicular to the wall and increasing solar access, while greater distance from the curve attractor produces flatter louvres and stronger shading. Accordingly, the curve attractor in variation 3 is extended across a large surface area to maximise winter sun exposure. This iterative, performance-driven approach can be related to the Al Bahar Towers by Aedas, where a folding façade based on an origami-inspired Hexagonal Kaleidocycle opens and closes in response to the sun’s position (Elghazi et al., 2014). The system is similarly developed through iterative cycles of experimentation with two key variables—opening size and rotation angle—to optimise environmental performance (Elghazi et al., 2014).",
+          "frame": "paper"
+        },
+        {
+          "type": "figure",
+          "title": "Grasshopper Scripts",
+          "subtitle": "Massing & Second Skin Definitions",
+          "src": "assets/projects/ex-of-in-house/grasshopper-scripts.jpg",
+          "alt": "Grasshopper visual scripting definitions for parametric massing and second skin louvre rotation",
+          "caption": "Reflecting on the process, learning Grasshopper was both challenging and engaging. While scripting was time-consuming at first, parametric design made iteration and optimisation highly efficient. This approach also required creative problem-solving. For example, using ‘Deconstruct Brep’ to extract edges proved unreliable for Ex of In House as indices shifted with parameter changes, requiring manual adjustments each time. I then shifted to more robust methods, including using a cutting volume, constructed vectors, and ‘Brep Closest Point’ command. This reinforced that multiple approaches can achieve the same outcome, but effective problem-solving leads to more adaptable and efficient workflows. Moving forward, I aim to apply these skills in studio and future architectural practice.",
+          "frame": "paper"
+        },
+        {
+          "type": "grid",
+          "title": "Fabrication & Physical Model",
+          "cols": 2,
+          "items": [
+            {
+              "src": "assets/projects/ex-of-in-house/fabrication-diagram.png",
+              "alt": "Exploded physical model fabrication diagram detailing laser-cut mountboard, 3D-printed spherical voids, and joinery",
+              "caption": "Exploded assembly — Laser-cut mountboard, 3D-printed PLA spherical voids, and boxboard topography",
+              "frame": "paper"
+            },
+            {
+              "src": "assets/projects/ex-of-in-house/model-photos.jpg",
+              "alt": "Eight views of the physical architectural model showing elevations, perspectives, and interior light",
+              "caption": "Completed physical model across perspective, elevation, and interior light studies",
+              "frame": "paper"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "title": "Interior Perspective",
+          "src": "assets/projects/ex-of-in-house/interior.jpg",
+          "alt": "Timber interior kitchen render with angled skylight and triangular louvre shadows cast across the floor",
+          "caption": "Daylight filtering through the triangular second-skin louvres into the timber kitchen"
+        }
+      ]
+    }
+  ]
+}

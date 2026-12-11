@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Ex of IN House — Parametric Study — Amy Vu</title>
+  <meta name="description" content="Taking Ex of IN House by Steven Holl Architects as a point of departure, this project explores two applications of parametric design: massing exploration and solar optimisation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="back-link" href="../../">&#8592; All Projects</a>
+      <div class="site-header__meta">
+        <span>Amy Vu</span>
+        <span>03 / 03</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container project-hero__grid">
+        <div>
+          <span class="project-hero__number">03</span>
+          <h1 class="project-hero__title">Ex of IN House — Parametric Study</h1>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>Project Type</dt>
+              <dd>Holiday Accommodation</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Location</dt>
+              <dd>60 Round Lake Road, New York</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Year Completed</dt>
+              <dd>2026</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Subject Name</dt>
+              <dd>Design Techniques</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Project Focus</dt>
+              <dd>Parametric Design</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Software</dt>
+              <dd>Grasshopper, Ladybug</dd>
+            </div>
+          </dl>
+          <div class="project-prose">
+          <p>Taking Ex of IN House by Steven Holl Architects as a point of departure, this project explores two applications of parametric design: massing exploration and solar optimisation.</p>
+          <p>The first uses Grasshopper to rapidly generate geometric variations through adjustable parameters, pushing the original design towards radical geometry and spatial experimentation.</p>
+          <p>The second explores variations in the building&#x27;s second skin, using Ladybug to evaluate solar performance through direct sun-hour analysis across the summer and winter solstices.</p>
+          <p>Together, the two explorations reveal parametric design as both a tool for architectural expression and a means of performance-driven decision-making.</p>
+          </div>
+        </div>
+        <div class="project-hero__image">
+          <button type="button" class="zoom-trigger" data-lightbox="../../assets/projects/ex-of-in-house/hero.jpg" data-caption="Ex of IN House — Parametric Study">
+            <img src="../../assets/projects/ex-of-in-house/hero.jpg" alt="Ex of IN House parametric study exterior render set in forest clearing">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="container project-body">
+    <section class="plate-block">
+      <div class="plate-block__header">
+        <h2 class="plate-block__title">Computational Design Workflow</h2>
+        
+      </div>
+      <figure class="plate-figure">
+        <div class="plate-media plate-media--paper">
+          <button type="button" class="zoom-trigger" data-lightbox="../../assets/projects/ex-of-in-house/workflow.jpg" data-caption="Computational Design Workflow">
+            <img src="../../assets/projects/ex-of-in-house/workflow.jpg" alt="Parametric massing workflow diagram showing variables, constraints, and variations 1 through 3" loading="lazy">
+          </button>
+        </div>
+      </figure>
+    </section>
+    <section class="plate-block">
+      <div class="plate-block__header">
+        <h2 class="plate-block__title">Parametric Second Skin Variations</h2>
+        
+      </div>
+      <figure class="plate-figure">
+        <div class="plate-media plate-media--paper">
+          <button type="button" class="zoom-trigger" data-lightbox="../../assets/projects/ex-of-in-house/second-skin-variations.jpg" data-caption="Parametric Second Skin Variations">
+            <img src="../../assets/projects/ex-of-in-house/second-skin-variations.jpg" alt="Comparison of three parametric louvre second skin variations across isometric and elevation views" loading="lazy">
+          </button>
+        </div>
+        <figcaption class="plate-caption">The second skin design is developed in parallel with solar analysis. In variation 1, Graph Mapper operates as a subdivision method, concentrating louvres toward the south where solar exposure is greatest. This results in the most effective shading performance; however, winter solar access is reduced due to the density of elements. Therefore, variation 2 introduces more dispersed louvres through Double Isotrim, with reduced panel depth and fewer vertical and horizontal divisions to allow greater penetration of low-angle sunlight. Building on this, variation 3 adopts triangular louvres, with a denser distribution above and a more scattered arrangement below, organised through a Dispatch Pattern. After experimenting with the curve attractor, I realised a logic: proximity to the curve reduces rotation, making louvres more perpendicular to the wall and increasing solar access, while greater distance from the curve attractor produces flatter louvres and stronger shading. Accordingly, the curve attractor in variation 3 is extended across a large surface area to maximise winter sun exposure. This iterative, performance-driven approach can be related to the Al Bahar Towers by Aedas, where a folding façade based on an origami-inspired Hexagonal Kaleidocycle opens and closes in response to the sun’s position (Elghazi et al., 2014). The system is similarly developed through iterative cycles of experimentation with two key variables—opening size and rotation angle—to optimise environmental performance (Elghazi et al., 2014).</figcaption>
+      </figure>
+    </section>
+    <section class="plate-block">
+      <div class="plate-block__header">
+        <h2 class="plate-block__title">Grasshopper Scripts</h2>
+        <span class="plate-block__subtitle">Massing &amp; Second Skin Definitions</span>
+      </div>
+      <figure class="plate-figure">
+        <div class="plate-media plate-media--paper">
+          <button type="button" class="zoom-trigger" data-lightbox="../../assets/projects/ex-of-in-house/grasshopper-scripts.jpg" data-caption="Grasshopper Scripts">
+            <img src="../../assets/projects/ex-of-in-house/grasshopper-scripts.jpg" alt="Grasshopper visual scripting definitions for parametric massing and second skin louvre rotation" loading="lazy">
+          </button>
+        </div>
+        <figcaption class="plate-caption">Reflecting on the process, learning Grasshopper was both challenging and engaging. While scripting was time-consuming at first, parametric design made iteration and optimisation highly efficient. This approach also required creative problem-solving. For example, using ‘Deconstruct Brep’ to extract edges proved unreliable for Ex of In House as indices shifted with parameter changes, requiring manual adjustments each time. I then shifted to more robust methods, including using a cutting volume, constructed vectors, and ‘Brep Closest Point’ command. This reinforced that multiple approaches can achieve the same outcome, but effective problem-solving leads to more adaptable and efficient workflows. Moving forward, I aim to apply these skills in studio and future architectural practice.</figcaption>
+      </figure>
+    </section>
+    <section class="plate-block">
+      <div class="plate-block__header">
+        <h2 class="plate-block__title">Fabrication &amp; Physical Model</h2>
+        
+      </div>
+      <div class="plate-grid plate-grid--2">
+      <figure class="plate-figure">
+        <div class="plate-media plate-media--paper">
+          <button type="button" class="zoom-trigger" data-lightbox="../../assets/projects/ex-of-in-house/fabrication-diagram.png" data-caption="Exploded assembly — Laser-cut mountboard, 3D-printed PLA spherical voids, and boxboard topography">
+            <img src="../../assets/projects/ex-of-in-house/fabrication-diagram.png" alt="Exploded physical model fabrication diagram detailing laser-cut mountboard, 3D-printed spherical voids, and joinery" loading="lazy">
+          </button>
+        </div>
+        <figcaption class="plate-caption">Exploded assembly — Laser-cut mountboard, 3D-printed PLA spherical voids, and boxboard topography</figcaption>
+      </figure>
+      <figure class="plate-figure">
+        <div class="plate-media plate-media--paper">
+          <button type="button" class="zoom-trigger" data-lightbox="../../assets/projects/ex-of-in-house/model-photos.jpg" data-caption="Completed physical model across perspective, elevation, and interior light studies">
+            <img src="../../assets/projects/ex-of-in-house/model-photos.jpg" alt="Eight views of the physical architectural model showing elevations, perspectives, and interior light" loading="lazy">
+          </button>
+        </div>
+        <figcaption class="plate-caption">Completed physical model across perspective, elevation, and interior light studies</figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="plate-block">
+      <div class="plate-block__header">
+        <h2 class="plate-block__title">Interior Perspective</h2>
+        
+      </div>
+      <figure class="plate-figure">
+        <div class="plate-media">
+          <button type="button" class="zoom-trigger" data-lightbox="../../assets/projects/ex-of-in-house/interior.jpg" data-caption="Interior Perspective">
+            <img src="../../assets/projects/ex-of-in-house/interior.jpg" alt="Timber interior kitchen render with angled skylight and triangular louvre shadows cast across the floor" loading="lazy">
+          </button>
+        </div>
+        <figcaption class="plate-caption">Daylight filtering through the triangular second-skin louvres into the timber kitchen</figcaption>
+      </figure>
+    </section>
+    </div>
+  </main>
+
+  <nav class="project-pager" aria-label="Project navigation">
+    <div class="container project-pager__inner">
+      <a class="pager-link" href="../flinders-street/">
+        <span class="pager-link__dir">&#8592; Previous</span>
+        <span class="pager-link__title">02 · Flinders Street Exhibition Space</span>
+      </a>
+      <a class="pager-link--index" href="../../">Project Menu</a>
+      <span></span>
+    </div>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>Amy Vu</span>
+      <span>amyvu.net</span>
+    </div>
+  </footer>
+
+  <script src="../../app.js"></script>
+</body>
+</html>
